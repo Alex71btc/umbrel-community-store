@@ -6,7 +6,7 @@ name: BOLT12 Pay
 icon: https://raw.githubusercontent.com/Alex71btc/umbrel-community-store/master/alex-bolt12-pay/icon_v2.png
 tagline: Self-hosted Lightning payments and identity with BOLT12, BIP353, LNURL, and Nostr
 category: bitcoin
-version: 0.3.31
+version: 0.3.32
 port: 8091
 description: |-
   BOLT12 Pay brings BOLT12 Offers to your LND node.
@@ -99,19 +99,19 @@ submission: https://github.com/getumbrel/umbrel-apps/pull/5429
 repo: https://github.com/Alex71btc/lndk-pay
 support: https://github.com/Alex71btc/lndk-pay/issues
 releaseNotes: |
-  BOLT12 Pay 0.3.31 - Important Security Update
+  BOLT12 Pay 0.3.32 - Zap and NWC improvements
 
-  Hardened API authentication, CSRF protection and browser security.
-  All users are strongly encouraged to upgrade.
+  Fixed Nostr Zap receipts for LND and Phoenixd.
+  Restored native Zap notifications.
+  Added NWC compatibility warnings in all five languages.
+  Hardened outgoing Zap receipt relay connections.
+  Retained all security improvements from 0.3.31.
 
-  Known issue: Some existing NWC connections may stop working
-  after upgrading. If affected, create a new NWC connection,
-  reconnect your client, verify it works and delete the old connection.
-  Do not downgrade to 0.3.30.
+  If an NWC connection is marked as incompatible, create a new
+  connection, reconnect your client and verify that it works
+  before deleting the old connection.
 
-  Special thanks to dritzps and Matt Hill (Start9).
-
-  https://github.com/Alex71btc/lndk-pay/releases/tag/v0.3.31
+  https://github.com/Alex71btc/lndk-pay/releases/tag/v0.3.32
 
 dependencies:
   - lightning
