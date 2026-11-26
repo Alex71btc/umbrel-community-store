@@ -6,7 +6,7 @@ name: BOLT12 Pay
 icon: https://raw.githubusercontent.com/Alex71btc/umbrel-community-store/master/alex-bolt12-pay/icon_v2.png
 tagline: Self-hosted Lightning payments and identity with BOLT12, BIP353, LNURL, and Nostr
 category: bitcoin
-version: 0.3.30
+version: 0.3.31
 port: 8091
 description: |-
   BOLT12 Pay brings BOLT12 Offers to your LND node.
@@ -99,13 +99,14 @@ submission: https://github.com/getumbrel/umbrel-apps/pull/5429
 repo: https://github.com/Alex71btc/lndk-pay
 support: https://github.com/Alex71btc/lndk-pay/issues
 releaseNotes: |
-  BOLT12 Pay 0.3.30
+  BOLT12 Pay 0.3.31 - Important Security Update
 
-  Changing the BOLT12 Pay password now signs out existing browser sessions
-  and locks the NWC admin controls. Sign in with the new password and unlock
-  NWC again to manage connections.
+  Hardened API authentication, CSRF protection and browser security.
+  All users are strongly encouraged to upgrade.
 
-  https://github.com/Alex71btc/lndk-pay/releases/tag/v0.3.30
+  Special thanks to dritzps and Matt Hill (Start9).
+
+  https://github.com/Alex71btc/lndk-pay/releases/tag/v0.3.31
 
 dependencies:
   - lightning
