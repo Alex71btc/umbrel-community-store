@@ -104,6 +104,11 @@ releaseNotes: |
   Hardened API authentication, CSRF protection and browser security.
   All users are strongly encouraged to upgrade.
 
+  Known issue: Some existing NWC connections may stop working
+  after upgrading. If affected, create a new NWC connection,
+  reconnect your client, verify it works and delete the old connection.
+  Do not downgrade to 0.3.30.
+
   Special thanks to dritzps and Matt Hill (Start9).
 
   https://github.com/Alex71btc/lndk-pay/releases/tag/v0.3.31
