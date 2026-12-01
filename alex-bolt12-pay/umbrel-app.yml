@@ -4,30 +4,38 @@ storage:
   dataRoot: data
 name: BOLT12 Pay
 icon: https://raw.githubusercontent.com/Alex71btc/umbrel-community-store/master/alex-bolt12-pay/icon_v2.png
-tagline: Self-hosted Lightning payments and identity with BOLT12, BIP353, LNURL, and Nostr
+tagline: Self-hosted Bitcoin and Lightning wallet, payments and Nostr identity
 category: bitcoin
-version: 0.3.32
+version: 0.4.0
 port: 8091
 description: |-
-  BOLT12 Pay brings BOLT12 Offers to your LND node.
+  BOLT12 Pay is a self-hosted Bitcoin and Lightning payment platform
+  with BOLT12, BIP353, LNURL, Nostr identities, Zaps and Nostr Wallet Connect.
 
-  Create and receive BOLT12 payments, use BIP353 and LNURL Lightning Addresses,
-  manage Nostr identities and Zaps, and connect wallets through Nostr Wallet Connect (NWC).
+  NEW IN 0.4.0
 
-  NEW IN 0.3.26: PHOENIXD SUPPORT
-
-  Connect an existing Phoenixd wallet as an alternative or additional Lightning
-  backend. Switch between LND and Phoenixd while keeping existing addresses,
-  Offers, payment history and NWC connections tied to their original wallet.
+  • Independent LND, Phoenixd and dual-backend operation.
+  • Integrated Bitcoin wallet with on-chain payments and fee acceleration.
+  • Unified Pay and Receive interface supporting Bitcoin and Lightning.
+  • Transaction history, historical fiat values and CSV exports.
+  • Android Companion 1.2.1 with on-chain push notifications.
+  • Backend lifecycle management and optional privacy cleanup.
+  • Improved payment security and persistent NWC budget accounting.
 
   BEFORE YOU INSTALL
 
-  • Umbrel currently requires the Lightning Node app for installation.
+  • The Lightning Node app is optional.
+  • Phoenixd-only installations do not require a local LND node.
+  • Connect an existing Phoenixd wallet or enable LND during setup.
+  • Both backends can be used side by side.
+  • If LND is installed, Umbrel provides a read-only LND mount.
+    Removing LND in Setup stops its use but cannot revoke this mount
+    until the platform recreates the container with an appropriate configuration.
   • For LND payments, your node must be synced and have an active channel.
-  • Phoenixd is optional and can run on another server.
   • Direct BOLT12 Offers work without a domain.
   • Lightning Addresses and public payment pages require your own domain.
-  • Cloudflare DNS automation and a Cloudflare Tunnel are optional.
+  • Cloudflare DNS automation and Cloudflare Tunnel are optional.
+
   UMBREL OS 2.0
 
   Open BOLT12 Pay at:
@@ -99,22 +107,27 @@ submission: https://github.com/getumbrel/umbrel-apps/pull/5429
 repo: https://github.com/Alex71btc/lndk-pay
 support: https://github.com/Alex71btc/lndk-pay/issues
 releaseNotes: |
-  BOLT12 Pay 0.3.32 - Zap and NWC improvements
+  BOLT12 Pay 0.4.0 - Independent Backends & Integrated Bitcoin Wallet
 
-  Fixed Nostr Zap receipts for LND and Phoenixd.
-  Restored native Zap notifications.
-  Added NWC compatibility warnings in all five languages.
-  Hardened outgoing Zap receipt relay connections.
-  Retained all security improvements from 0.3.31.
+  Independent LND, Phoenixd and dual-backend operation.
+  Integrated on-chain wallet with UTXO selection, RBF and CPFP,
+  depending on backend capabilities.
+  Unified Pay and Receive interface with BOLT11, BOLT12,
+  BIP353, LNURL and BIP21.
+  Historical fiat values and CSV exports.
+  Android Companion 1.2.1 with on-chain notifications.
+  Backend lifecycle management and privacy cleanup.
+  Improved payment security and persistent NWC budget accounting.
+  Available in English, German, Spanish, French and Polish.
 
-  If an NWC connection is marked as incompatible, create a new
-  connection, reconnect your client and verify that it works
-  before deleting the old connection.
+  Designed to preserve existing wallet bindings, offers, aliases,
+  Nostr identities, NWC connections and Companion pairings.
 
-  https://github.com/Alex71btc/lndk-pay/releases/tag/v0.3.32
+  Back up your application data before upgrading.
 
-dependencies:
-  - lightning
+  https://github.com/Alex71btc/lndk-pay/releases/tag/v0.4.0
+
+dependencies: []
 gallery:
   - https://raw.githubusercontent.com/Alex71btc/umbrel-community-store/master/alex-bolt12-pay/screenshots/1.png
   - https://raw.githubusercontent.com/Alex71btc/umbrel-community-store/master/alex-bolt12-pay/screenshots/2.png
