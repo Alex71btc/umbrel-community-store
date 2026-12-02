@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_WHITELIST: "/,/alias,/alias/*,/.well-known,/.well-known/*,/api/lnurl,/api/lnurl/*,/api/qr,/api/qr/*,/api/companion/pair,/api/companion/subscription,/api/companion/client,/icon.svg,/icon.png,/service-worker.js,/public.webmanifest,/pay.webmanifest,/assets,/assets/*"
   web:
     # Local acceptance candidate. A release must pin the validated image digest.
-    image: alex71btc/bolt12-pay:0.4.2-rc4@sha256:f66a0406488f315a746501fed9e20348575341846cd1ce5efec69774c6a71d6c
+    image: alex71btc/bolt12-pay:0.4.2-rc5@sha256:a981c82ba5276705bceddb005f448b8c3165d9b7d9a11a3325e07fe2523bfd00
     restart: on-failure
     environment:
       APP_DATA_DIR: /data

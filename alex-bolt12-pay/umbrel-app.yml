@@ -6,7 +6,7 @@ name: BOLT12 Pay
 icon: https://raw.githubusercontent.com/Alex71btc/umbrel-community-store/master/alex-bolt12-pay/icon_v2.png
 tagline: Self-hosted Bitcoin and Lightning wallet, payments and Nostr identity
 category: bitcoin
-version: 0.4.2-rc4
+version: 0.4.2-rc5
 port: 8091
 description: |-
   BOLT12 Pay is a self-hosted Bitcoin and Lightning payment platform
@@ -123,7 +123,9 @@ releaseNotes: |
   - Improved BOLT12 offer QR size and enlarged QR view.
   - Fixed standard BIP353 address changes in Setup.
 
-  Community test release RC4 (AMD64).
+  - Unified BIP353 address and BOLT12 offer presentation.
+
+  Community test release RC5 (AMD64).
 
 dependencies: []
 gallery:
