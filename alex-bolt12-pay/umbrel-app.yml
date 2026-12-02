@@ -127,7 +127,6 @@ releaseNotes: |
   Designed to preserve existing wallet bindings, offers, aliases,
   Nostr identities, NWC connections and Companion pairings.
 
-  Back up your application data before upgrading.
 
   https://github.com/Alex71btc/lndk-pay/releases/tag/v0.4.1
 
