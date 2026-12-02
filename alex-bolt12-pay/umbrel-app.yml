@@ -6,7 +6,7 @@ name: BOLT12 Pay
 icon: https://raw.githubusercontent.com/Alex71btc/umbrel-community-store/master/alex-bolt12-pay/icon_v2.png
 tagline: Self-hosted Bitcoin and Lightning wallet, payments and Nostr identity
 category: bitcoin
-version: 0.4.2-rc5
+version: 0.4.2
 port: 8091
 description: |-
   BOLT12 Pay is a self-hosted Bitcoin and Lightning payment platform
@@ -109,23 +109,54 @@ submission: https://github.com/getumbrel/umbrel-apps/pull/5429
 repo: https://github.com/Alex71btc/lndk-pay
 support: https://github.com/Alex71btc/lndk-pay/issues
 releaseNotes: |
-  BOLT12 Pay 0.4.2 - Improved BOLT12 Receive
+  BOLT12 Pay 0.4.2 - Your Bitcoin & Lightning Wallet
 
-  - Wallet-specific BOLT12 receiving addresses.
+  A major update introducing an integrated Bitcoin wallet,
+  independent Lightning backends and redesigned payments.
+
+  INDEPENDENT BACKENDS
+  - LND-only, Phoenixd-only and dual-backend operation.
+  - No local LND node required for Phoenixd.
+  - Backend switching and lifecycle management.
+  - Optional backend privacy cleanup.
+
+  BITCOIN WALLET
+  - Lightning and on-chain balances.
+  - On-chain sending and receiving.
+  - UTXO selection and configurable transaction fees.
+  - RBF and CPFP, depending on backend capabilities.
+  - Custom Mempool explorer support.
+  - LND message signing and wallet details.
+
+  PAY AND RECEIVE
+  - Redesigned unified payment interface.
+  - BOLT11, BOLT12, BIP353, LNURL and BIP21.
+  - Bitcoin and Lightning QR scanning.
+  - Payment method selection for combined requests.
+  - Wallet-specific BOLT12 offers and BIP353 addresses.
   - Simple standard receiving backend assignment.
-  - Republish existing standard BIP353 addresses.
-  - Create alternative BIP353 aliases for each wallet.
-  - Improved legacy offer compatibility.
+  - Alternative BIP353 aliases for individual wallets.
+  - Larger, expandable BOLT12 offer QR codes.
+  - Improved compatibility with existing receiving addresses.
 
-  - Preserve active payment backend when republishing.
-  - Improved standard address verification with DNS cache handling.
+  ACTIVITY AND FIAT
+  - Lightning and on-chain transaction history.
+  - Historical and current fiat valuations.
+  - Backend-specific filters and CSV exports.
 
-  - Improved BOLT12 offer QR size and enlarged QR view.
-  - Fixed standard BIP353 address changes in Setup.
+  ANDROID COMPANION 1.2.1
+  - Lightning and on-chain payment notifications.
+  - Improved payment-link handling.
 
-  - Unified BIP353 address and BOLT12 offer presentation.
+  NOSTR AND SECURITY
+  - Nostr identities, Zaps and Nostr Wallet Connect.
+  - Persistent NWC budget accounting.
+  - Improved payment security and backend isolation.
+  - Improved preservation of existing wallet bindings.
 
-  Community test release RC5 (AMD64).
+  Available in English, German, Spanish, French and Polish.
+
+  https://github.com/Alex71btc/lndk-pay/releases/tag/v0.4.2
 
 dependencies: []
 gallery:
