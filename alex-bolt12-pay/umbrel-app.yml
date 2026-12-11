@@ -4,11 +4,13 @@ storage:
   dataRoot: data
 name: BOLT12 Pay
 icon: https://raw.githubusercontent.com/Alex71btc/umbrel-community-store/master/alex-bolt12-pay/icon_v2.png
-tagline: Self-hosted Bitcoin and Lightning wallet, payments and Nostr identity
+tagline: Self-hosted Lightning addresses (BOLT12/LNURL), powerful browser wallet, NIP-05, Zaps, NWC
 category: bitcoin
 version: "0.4.4"
 port: 8091
 description: |-
+  Self-hosted Lightning addresses with BOLT12 & LNURL, powerful browser wallet with Lightning & on-chain payments, contacts and transaction history, NIP-05, Zaps, NWC, LND & Phoenixd backends and Cloudflare automation.
+
   Self-host everything.
   Your Lightning addresses.
   Your Nostr identity.
