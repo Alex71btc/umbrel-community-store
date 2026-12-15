@@ -6,7 +6,7 @@ name: BOLT12 Pay
 icon: https://raw.githubusercontent.com/Alex71btc/umbrel-community-store/master/alex-bolt12-pay/icon_v2.png
 tagline: Self-hosted Lightning addresses (BOLT12/LNURL), powerful browser wallet, NIP-05, Zaps, NWC
 category: bitcoin
-version: "0.4.4"
+version: "0.4.5"
 port: 8091
 description: |-
   Self-hosted Lightning addresses with BOLT12 & LNURL, powerful browser wallet with Lightning & on-chain payments, contacts and transaction history, NIP-05, Zaps, NWC, LND & Phoenixd backends and Cloudflare automation.
@@ -16,12 +16,13 @@ description: |-
   Your Nostr identity.
   Your wallets.
   Your server.
+  Your relay.
   Your level of privacy.
   Your choice.
 
-  BOLT12 Pay is a self-hosted Bitcoin and Lightning payment and identity platform supporting LND + LNDK, Phoenixd, or both.
+  BOLT12 Pay is a self-hosted Bitcoin and Lightning payment and identity platform connecting to LND through an integrated modified LNDK fork, Phoenixd, or both.
 
-  Create and manage your own Lightning addresses using BOLT12, BIP353, LNURL and BOLT11. Manage your Nostr identity, receive Zaps and connect compatible applications through Nostr Wallet Connect.
+  Create Lightning addresses using BOLT12, BIP353, LNURL and BOLT11. Manage your Nostr identity and Zaps, connect apps through Nostr Wallet Connect, and optionally run your own integrated Khatru relay.
 
   Send and receive Bitcoin and Lightning payments, manage your existing backend wallets, inspect channel liquidity and transaction history, and export your activity with fiat valuations.
 
@@ -34,15 +35,17 @@ submission: https://github.com/getumbrel/umbrel-apps/pull/5429
 repo: https://github.com/Alex71btc/lndk-pay
 support: https://github.com/Alex71btc/lndk-pay/issues
 releaseNotes: |-
-  More accurate historical fiat valuations for Lightning and on-chain transactions, with persistent price references, expandable rate details and improved CSV exports.
+  Integrated, optional Khatru Nostr relay with Relay Manager, connection access controls and private/public address selection.
 
-  Improved Lightning address compatibility. Ordinary LNURL payments no longer require unnecessary DNSSEC confirmations. Payment method selection is available when both BOLT12 and LNURL are supported.
+  Expanded Nostr Wallet Connect management: edit connection names, budgets, per-payment limits and permissions without re-pairing. Improved wallet history and Zap metadata.
 
-  Improved Nostr Wallet Connect interoperability, including LaWallet, and LNURL connectivity and error handling.
+  Optional own Zap receipts and configurable encrypted Zap notifications. Existing external relay support remains available.
 
-  Strict BIP353 DNSSEC validation and existing payment security protections remain in place. Historical fiat references are integrated into backend-scoped privacy cleanup.
+  Simplified initial setup, unified domain configuration and improved Nostr identity, Lightning address and Zap management.
 
-  Existing wallet connections, addresses, settings, transaction history and Companion pairings are retained. Android Companion remains at version 1.2.2.
+  Security and reliability improvements for NWC budgets and relay access. Existing wallet connections, addresses, settings and transaction history are preserved during normal upgrades.
+
+  Android Companion remains at version 1.2.2.
 
 dependencies: []
 gallery:
