@@ -6,7 +6,7 @@ name: BOLT12 Pay
 icon: https://raw.githubusercontent.com/Alex71btc/umbrel-community-store/master/alex-bolt12-pay/icon_v2.png
 tagline: Self-hosted Lightning addresses (BOLT12/LNURL), powerful browser wallet, NIP-05, Zaps, NWC
 category: bitcoin
-version: "0.4.5"
+version: "0.4.5.1"
 port: 8091
 description: |-
   Self-hosted Lightning addresses with BOLT12 & LNURL, powerful browser wallet with Lightning & on-chain payments, contacts and transaction history, NIP-05, Zaps, NWC, LND & Phoenixd backends and Cloudflare automation.
@@ -35,15 +35,13 @@ submission: https://github.com/getumbrel/umbrel-apps/pull/5429
 repo: https://github.com/Alex71btc/lndk-pay
 support: https://github.com/Alex71btc/lndk-pay/issues
 releaseNotes: |-
-  Integrated, optional Khatru Nostr relay with Relay Manager, connection access controls and private/public address selection.
+  Improved integrated Khatru relay networking on Umbrel, with direct Cloudflare Tunnel connectivity through the shared Docker network and no additional host port.
 
-  Expanded Nostr Wallet Connect management: edit connection names, budgets, per-payment limits and permissions without re-pairing. Improved wallet history and Zap metadata.
+  Public WebSocket connection verification and copyable relay proxy targets.
 
-  Optional own Zap receipts and configurable encrypted Zap notifications. Existing external relay support remains available.
+  Improved upgrade compatibility for existing integrated NWC connections without re-pairing. Wallet bindings, budgets, permissions and transaction history are preserved.
 
-  Simplified initial setup, unified domain configuration and improved Nostr identity, Lightning address and Zap management.
-
-  Security and reliability improvements for NWC budgets and relay access. Existing wallet connections, addresses, settings and transaction history are preserved during normal upgrades.
+  Added Relay Manager shortcuts to the homepage and setup navigation.
 
   Android Companion remains at version 1.2.2.
 

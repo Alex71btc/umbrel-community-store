@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_WHITELIST: "/,/alias,/alias/*,/.well-known,/.well-known/*,/api/lnurl,/api/lnurl/*,/api/qr,/api/qr/*,/api/companion/pair,/api/companion/subscription,/api/companion/client,/icon.svg,/icon.png,/service-worker.js,/public.webmanifest,/pay.webmanifest,/assets,/assets/*"
   web:
     # Multiarch release pinned to the validated OCI index digest.
-    image: alex71btc/bolt12-pay:0.4.5@sha256:b0d640f3f0ec30e8876174362c0716ce91afaf94ead793b0775766507419680b
+    image: alex71btc/bolt12-pay:0.4.5.1@sha256:1e2810c8951b25f24fa0f9e1211d294789df7578a3c977cb84ce7ee56d7b01b9
     restart: on-failure
     environment:
       APP_DATA_DIR: /data
@@ -18,6 +18,11 @@ services:
       SECRETS_JSON_PATH: /data/config/secrets.json
       PAY_UI_SESSION_TTL: "1800"
       CORS_ORIGINS: "*"
+
+      BOLT12_PAY_RELAY_NETWORK: "1"
+      BOLT12_PAY_RELAY_CLIENT_BIND: "0.0.0.0"
+      BOLT12_PAY_RELAY_CLIENT_PORT: "18476"
+      BOLT12_PAY_RELAY_PROXY_TARGET: "alex-bolt12-pay_web_1:18476"
 
       BOLT12_PAY_MANAGE_LNDK: "true"
       BOLT12_PAY_STATIC_LND_MOUNT: "${BOLT12_PAY_STATIC_LND_MOUNT:-false}"
@@ -44,6 +49,8 @@ services:
       LNURL_SHARED_DESCRIPTION: "LNURL payment"
       LNURL_DEFAULT_DESCRIPTION: "Lightning payment"
       LNURL_ALIAS_MAP: ""
+    expose:
+      - "18476/tcp"
     volumes:
       - ${APP_DATA_DIR}/data:/data
       # Static on umbrelOS. Deactivate/Remove stops LND use and LNDK but
