@@ -1,4 +1,4 @@
-manifestVersion: 1
+manifestVersion: 2.0
 id: alex-bolt12-pay
 storage:
   dataRoot: data
@@ -6,19 +6,20 @@ environment:
   - name: PAY_UI_COOKIE_SECURE
     services:
       - web
-    default: "false"
+    default: "true"
     options:
-      - "true"
+      - "false"
     note: >-
-      Enable for HTTPS-only management with a trusted certificate and HTTP blocked
-      or redirected at ingress. Allows remote Nostr signers behind TLS-terminating
-      proxies. HTTP logins stop working. This setting does not enable TLS or redirect HTTP.
+      Secure cookies are enabled by default for HTTPS management and remote Nostr
+      signers. Use a trusted certificate. Select false only for legacy HTTP access;
+      remote signers still require HTTPS. This setting does not enable TLS or redirect HTTP.
 name: BOLT12 Pay
 icon: https://raw.githubusercontent.com/Alex71btc/umbrel-community-store/master/alex-bolt12-pay/icon_v2.png
 tagline: Self-hosted Lightning addresses (BOLT12/LNURL), powerful browser wallet, NIP-05, Zaps, NWC
 category: bitcoin
-version: "0.4.6.1"
+version: "0.4.6.2"
 port: 8091
+requiresHttps: true
 description: |-
   Self-hosted Lightning addresses with BOLT12 & LNURL, powerful browser wallet with Lightning & on-chain payments, contacts and transaction history, NIP-05, Zaps, NWC, LND & Phoenixd backends and Cloudflare automation.
 
@@ -46,13 +47,15 @@ submission: https://github.com/getumbrel/umbrel-apps/pull/5429
 repo: https://github.com/Alex71btc/lndk-pay
 support: https://github.com/Alex71btc/lndk-pay/issues
 releaseNotes: |-
-  Umbrel packaging revision 0.4.6.1 (BOLT12 Pay 0.4.6)
+  Umbrel packaging revision 0.4.6.2 (BOLT12 Pay 0.4.6)
 
-  On umbrelOS 2.x, App Settings now offers PAY_UI_COOKIE_SECURE for HTTPS-only
-  management behind TLS-terminating proxies. To use QR or bunker remote signers
-  when HTTPS is not recognized, use a trusted HTTPS-only ingress and enable this
-  setting. It does not enable TLS or redirect HTTP. Leave the default unchanged
-  if you use HTTP for administration. No image, APK, wallet or data changes.
+  Requires umbrelOS 2.0 or later. Umbrel now opens the app over HTTPS by default,
+  with secure session cookies enabled for QR and bunker remote signers.
+  Use a trusted certificate. You may need to sign in again after updating.
+  For HTTPS-only remote access, block or redirect HTTP at your ingress.
+  Legacy HTTP management can be enabled in App Settings by setting
+  PAY_UI_COOKIE_SECURE to false; remote signers still require HTTPS.
+  No image, APK, wallet or data changes.
 
   BOLT12 Pay 0.4.6 - Major feature update
 
