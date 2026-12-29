@@ -17,6 +17,7 @@ services:
       CONFIG_JSON_PATH: /data/config.json
       SECRETS_JSON_PATH: /data/config/secrets.json
       PAY_UI_SESSION_TTL: "1800"
+      PAY_UI_COOKIE_SECURE: "false"
       CORS_ORIGINS: "*"
 
       BOLT12_PAY_RELAY_NETWORK: "1"
