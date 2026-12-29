@@ -17,7 +17,7 @@ name: BOLT12 Pay
 icon: https://raw.githubusercontent.com/Alex71btc/umbrel-community-store/master/alex-bolt12-pay/icon_v2.png
 tagline: Self-hosted Lightning addresses (BOLT12/LNURL), powerful browser wallet, NIP-05, Zaps, NWC
 category: bitcoin
-version: "0.4.6.2"
+version: "0.4.6.3"
 port: 8091
 requiresHttps: true
 description: |-
@@ -47,6 +47,14 @@ submission: https://github.com/getumbrel/umbrel-apps/pull/5429
 repo: https://github.com/Alex71btc/lndk-pay
 support: https://github.com/Alex71btc/lndk-pay/issues
 releaseNotes: |-
+  Umbrel packaging revision 0.4.6.3 (BOLT12 Pay 0.4.6)
+
+  Fix proxy access for the integrated relay on the same public HTTPS domain,
+  including NWC connection paths, public relay verification, Zap receipts and
+  encrypted Zap notifications. The app's relay authorization remains in place.
+  Existing dedicated relay addresses continue to work if their routing is retained.
+  No image, APK, wallet or data changes.
+
   Umbrel packaging revision 0.4.6.2 (BOLT12 Pay 0.4.6)
 
   Requires umbrelOS 2.0 or later. Umbrel now opens the app over HTTPS by default,
